@@ -1,0 +1,426 @@
+Launching lib\main.dart on 2409BRN2CY in debug mode...
+Running Gradle task 'assembleDebug'...                             28.3s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...       
+I/flutter_fventas(24805): Late-enabling -Xcheck:jni
+I/flutter_fventas(24805): Using CollectorTypeCMC GC.
+I/flutter_fventas(24805): AssetManager2(0xb400007989c19578) locale list changing from [] to [es-US]
+D/flutter_fventas(24805): blurUtils, initBackgroundBlurMinInterval processName(com.example.s11_app_flutter_fventas), inWhiteLists(0)
+I/flutter_fventas(24805): AssetManager2(0xb400007989c12b38) locale list changing from [] to [es-US]
+D/FlutterJNI(24805): Beginning load of flutter...
+D/FlutterJNI(24805): flutter (null) was loaded normally!
+E/flutter_fventas(24805): setpriority success to 100 : mali-cmar-backend
+I/flutter_fventas(24805): AssetManager2(0xb400007989c21598) locale list changing from [] to [es-US]
+W/flutter_fventas(24805): type=1400 audit(0.0:13191019): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=307483996 scontext=u:r:untrusted_app:s0:c227,c257,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.example.s11_app_flutter_fventas
+E/flutter_fventas(24805): setpriority success to 100 : mali-cmar-backend
+I/flutter (24805): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+D/FlutterGeolocator(24805): Attaching Geolocator to activity
+I/flutter_fventas(24805): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/flutter_fventas(24805): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/flutter_fventas(24805): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/flutter_fventas(24805): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+D/FlutterRenderer(24805): Width is zero. 0,0
+D/flutter_fventas(24805): MiuiProcessManagerServiceStub setSchedFifo
+D/FlutterRenderer(24805): Width is zero. 0,0
+E/flutter_fventas(24805): [perfctl] 24805 24805 FPSGO ver:7
+E/flutter_fventas(24805): [perfctl] 1 1 1 0
+D/FlutterJNI(24805): Sending viewport metrics to the engine.
+I/flutter_fventas(24805): Compiler allocated 6432KB to compile void android.view.ViewRootImpl.performTraversals()
+D/FlutterGeolocator(24805): Creating service.
+D/FlutterGeolocator(24805): Binding to location service.
+D/FlutterGeolocator(24805): Geolocator foreground service connected
+D/FlutterGeolocator(24805): Initializing Geolocator services
+D/FlutterGeolocator(24805): Flutter engine connected. Connected engine count 1
+D/FlutterJNI(24805): Sending viewport metrics to the engine.
+Installing build\app\outputs\flutter-apk\app-debug.apk...          31.9s
+Uninstalling old version...
+Installing build\app\outputs\flutter-apk\app-debug.apk...          14.0s
+I/flutter_fventas(26573): Late-enabling -Xcheck:jni
+I/flutter_fventas(26573): Using CollectorTypeCMC GC.
+I/flutter_fventas(26573): AssetManager2(0xb400007989c1b198) locale list changing from [] to [es-US]
+D/flutter_fventas(26573): blurUtils, initBackgroundBlurMinInterval processName(com.example.s11_app_flutter_fventas), inWhiteLists(0)
+I/flutter_fventas(26573): AssetManager2(0xb400007989c16698) locale list changing from [] to [es-US]
+D/FlutterJNI(26573): Beginning load of flutter...
+D/FlutterJNI(26573): flutter (null) was loaded normally!
+E/flutter_fventas(26573): setpriority success to 100 : mali-cmar-backend
+I/flutter_fventas(26573): AssetManager2(0xb400007989c1e6b8) locale list changing from [] to [es-US]
+W/flutter_fventas(26573): type=1400 audit(0.0:13191485): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=307487683 scontext=u:r:untrusted_app:s0:c228,c257,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.example.s11_app_flutter_fventas
+E/flutter_fventas(26573): setpriority success to 100 : mali-cmar-backend
+I/flutter (26573): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+D/FlutterGeolocator(26573): Attaching Geolocator to activity
+I/flutter_fventas(26573): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/flutter_fventas(26573): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/flutter_fventas(26573): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/flutter_fventas(26573): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+D/FlutterRenderer(26573): Width is zero. 0,0
+D/flutter_fventas(26573): MiuiProcessManagerServiceStub setSchedFifo
+D/FlutterRenderer(26573): Width is zero. 0,0
+E/flutter_fventas(26573): [perfctl] 26573 26573 FPSGO ver:7
+E/flutter_fventas(26573): [perfctl] 1 1 1 0
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/VRI[MainActivity](26573): vri.reportNextDraw 0 Rect(0, 0 - 720, 1640) android.view.ViewRootImpl.performTraversals:5618 android.view.ViewRootImpl.doTraversal:4165 android.view.ViewRootImpl$TraversalRunnable.run:12567 android.view.Choreographer$CallbackRecord.run:2040 android.view.Choreographer$CallbackRecord.run:2049 
+D/SurfaceView(26573): UPDATE null, mIsCastMode = false
+D/ViewRootImplStubImpl(26573): onSurfaceViewAttached:
+D/ViewRootImplStubImpl(26573): , vri:android.view.ViewRootImpl@47bd917, com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity
+D/ViewRootImplStubImpl(26573): , vri size:720x1640
+D/ViewRootImplStubImpl(26573): , surfaceView:io.flutter.embedding.android.FlutterSurfaceView{53b6996 V.E...... ......ID 0,0-720,1640}, SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]
+D/ViewRootImplStubImpl(26573): , surfaceView size:720x1640
+D/ViewRootImplStubImpl(26573): , surfaceControl:Surface(name=53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity](BLAST)#478407)/@0x3aaa104
+D/BufferQueueConsumer(26573): [](id:67cd00000001,api:0,p:-1,c:26573) connect: controlledByApp=false
+D/BLASTBufferQueue(26573): [53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]#1](f:0,a:0) constructor()
+D/BLASTBufferQueue(26573): [53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]#1](f:0,a:0) update width=720 height=1640 format=4 mTransformHint=0
+Syncing files to device 2409BRN2CY...                           
+I/flutter_fventas(26573): Compiler allocated 6432KB to compile void android.view.ViewRootImpl.performTraversals()
+I/Choreographer(26573): first vsync insert message into MessageQueue Head
+I/Choreographer(26573): Skipped 76 frames!  The application may be doing too much work on its main thread.
+D/SurfaceView(26573): UPDATE Surface(name=53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]#478406)/@0x63c8922, mIsProjectionMode = false
+D/FlutterGeolocator(26573): Creating service.
+D/FlutterGeolocator(26573): Binding to location service.
+D/HWUI    (26573): [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+D/HWUI    (26573): [HWUI] EnhanceVkPipelineCache is disabled
+D/HWUI    (26573): [HWUI] Flag ddre enabled
+W/MIUIScout App(26573): Enter APP_SCOUT_SLOW state
+D/FlutterGeolocator(26573): Geolocator foreground service connected
+D/FlutterGeolocator(26573): Initializing Geolocator services
+D/FlutterGeolocator(26573): Flutter engine connected. Connected engine count 1
+D/ProfileInstaller(26573): Installing profile for com.example.s11_app_flutter_fventas
+W/BpBinder(26573): PerfMonitor binderTransact: time=254ms interface=android.app.IActivityTaskManager code=1
+D/WindowLayoutComponentImpl(26573): Register WindowLayoutInfoListener on Context=com.example.s11_app_flutter_fventas.MainActivity@8fa9c99, of which baseContext=android.app.ContextImpl@26b0a59
+I/PowerHalMgrImpl(26573): perfLockAcq is supported. 
+Syncing files to device 2409BRN2CY...                            1,023ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on 2409BRN2CY is available at: http://127.0.0.1:60546/0aHpaSards4=/
+The Flutter DevTools debugger and profiler on 2409BRN2CY is available at: http://127.0.0.1:60546/0aHpaSards4=/devtools/?uri=ws://127.0.0.1:60546/0aHpaSards4=/ws
+
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+W/flutter_fventas(26573): userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+I/flutter_fventas(26573): Background concurrent mark compact GC freed 11MB AllocSpace bytes, 11(312KB) LOS objects, 63% free, 3580KB/9724KB, paused 430us,6.699ms total 51.879ms
+D/Activity(26573): Activity = ActivityInfo{3626a47 com.example.s11_app_flutter_fventas.MainActivity}, Resume onConfigurationChanged = {1.0 716mcc17mnc [es_US] ldltr sw360dp w360dp h820dp 320dpi nrml long port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 720, 1640) mAppBounds=Rect(0, 0 - 720, 1640) mMaxBounds=Rect(0, 0 - 720, 1640) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+D/SecurityManager(26573): checkAccessControl flag0
+D/VRI[MainActivity](26573): vri.reportNextDraw 0 Rect(0, 0 - 720, 1640) android.view.ViewRootImpl.performTraversals:5618 android.view.ViewRootImpl.doTraversal:4165 android.view.ViewRootImpl$TraversalRunnable.run:12567 android.view.Choreographer$CallbackRecord.run:2040 android.view.Choreographer$CallbackRecord.run:2049 
+I/flutter_fventas(26573): AssetManager2(0xb400007989c54218) locale list changing from [] to [en]
+W/BpBinder(26573): PerfMonitor binderTransact: time=879ms interface=android.system.keystore2.IKeystoreSecurityLevel code=2
+I/flutter_fventas(26573): AssetManager2(0xb400007989c50078) locale list changing from [] to [es-US]
+I/Choreographer(26573): Skipped 156 frames!  The application may be doing too much work on its main thread.
+I/GrallocExtra(26573): gralloc_extra_query:is_SW3D 0
+I/GrallocExtra(26573): gralloc_extra_query:is_SW3D 0
+W/libc    (26573): Access denied finding property "ro.vendor.display.iris_x7.support"
+D/BLASTBufferQueue(26573): [53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=720x1640 mFrameNumber=1 applyTransaction=true mTimestamp=2048655347588414(auto) mPendingTransactions.size=0 graphicBufferId=114130165956618 transform=0
+D/WmSystemUiDebug(26573): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:io.flutter.plugin.platform.PlatformPlugin.setSystemChromeSystemUIOverlayStyle:514 io.flutter.plugin.platform.PlatformPlugin.access$700:36 io.flutter.plugin.platform.PlatformPlugin$1.setSystemUiOverlayStyle:123 io.flutter.embedding.engine.systemchannels.PlatformChannel$1.onMethodCall:130 io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage:267 io.flutter.embedding.engine.dart.DartMessenger.invokeHandler:286 io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger:313 io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run:0 android.os.Handler.handleCallback:1029 android.os.Handler.dispatchMessage:107 
+D/VRI[MainActivity](26573): vri.reportNextDraw 0 Rect(0, 0 - 720, 1640) android.view.ViewRootImpl.performTraversals:5618 android.view.ViewRootImpl.doTraversal:4165 android.view.ViewRootImpl$TraversalRunnable.run:12567 android.view.Choreographer$CallbackRecord.run:2040 android.view.Choreographer$CallbackRecord.run:2049 
+D/VRI[MainActivity](26573): vri.Setup new sync=wmsSync-VRI[MainActivity]#1
+E/SurfaceSyncGroup(26573): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#1) as ready
+D/VRI[MainActivity](26573): vri.reportDrawFinished 0 0 Rect(0, 0 - 720, 1640)
+E/SurfaceSyncGroup(26573): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#2) as ready
+I/SKIA    (26573): CreateGraphicsPipeline pipeline cache hit. elpased time: 48.29 ms.
+I/SKIA    (26573): CreateGraphicsPipeline pipeline cache hit. elpased time: 13.79 ms.
+D/BLASTBufferQueue(26573): [VRI[MainActivity]#0](f:0,a:1) acquireNextBufferLocked size=720x1640 mFrameNumber=1 applyTransaction=true mTimestamp=2048656818255491(auto) mPendingTransactions.size=0 graphicBufferId=114130165956626 transform=0
+I/HWUI    (26573): Davey! duration=1637ms; Flags=129, FrameTimelineVsyncId=1407524624, IntendedVsync=2048655183697187, Vsync=2048655483072143, InputEventId=0, HandleInputStart=2048655495291799, AnimationStart=2048655495295799, PerformTraversalsStart=2048655495305953, DrawStart=2048655592884799, FrameDeadline=2048655203697187, FrameStartTime=2048655489298876, FrameInterval=16631942, WorkloadTarget=20000000, FlingPosition=0, FlingFrameInterval=0, InputEventTime=0, InputEventAction=0, FirstTimeForInputEventAction=0, InputEventSignal=0, WindowMode=0, SyncQueued=2048655626134876, SyncStart=2048655626246876, IssueDrawCommandsStart=2048655627843799, SwapBuffers=2048656813473953, FrameCompleted=2048656820974876, DequeueBufferDuration=12374538, QueueBufferDuration=1125000, GpuCompleted=2048656815770568, SwapBuffersCompleted=2048656820974876, DisplayPresentTime=0, CommandSubmissionCompleted=2048656813473953, 
+I/HandWritingStubImpl(26573): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(26573): getCurrentKeyboardType: 1
+D/InsetsController(26573): hide(ime(), fromIme=false)
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:a3f77170: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/HandWritingStubImpl(26573): getCurrentKeyboardType: 1
+W/flutter_fventas(26573): sendGameRenderCheck remote service is not exist.
+E/flutter_fventas(26573): DynamicFPS DF open fail: No such file or directory
+I/flutter_fventas(26573): AssetManager2(0xb400007989c41938) locale list changing from [] to [es-US]
+I/flutter_fventas(26573): AssetManager2(0xb400007989c6c8b8) locale list changing from [] to [es-US]
+I/flutter_fventas(26573): AssetManager2(0xb400007989c72cb8) locale list changing from [] to [es-US]
+E/flutter_fventas(26573): FrameInsert open fail: No such file or directory
+D/libEGL  (26573): Post task 1
+D/libEGL  (26573): Worker thread start 513508250624
+D/libEGL  (26573): Run task 1
+W/WindowOnBackDispatcher(26573): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@a277b94
+E/LB      (26573): fail to open file: No such file or directory
+E/LB      (26573): fail to open node: No such file or directory
+E/LB      (26573): fail to open node: No such file or directory
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048662390, downTime=2048662390, phoneEventTime=21:44:06.614 } moveCount:0
+W/MirrorManager(26573): this model don't Support
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048662490, downTime=2048662390, phoneEventTime=21:44:06.714 } moveCount:0
+I/Choreographer(26573): Skipped 37 frames!  The application may be doing too much work on its main thread.
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:a7981c44: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/HandWritingStubImpl(26573): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(26573): getCurrentKeyboardType: 1
+D/InsetsController(26573): show(ime(), fromIme=false)
+D/InsetsController(26573): com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity  show: ime android.view.InsetsController@bf9c56 android.view.InsetsController.applyAnimation:2234 android.view.InsetsController.applyAnimation:2205 android.view.InsetsController.show:1314 android.view.inputmethod.InputMethodManager.showSoftInput:2523 android.view.inputmethod.InputMethodManager.showSoftInput:2465 android.view.inputmethod.InputMethodManager.showSoftInput:2457 
+D/InsetsController(26573): Setting requestedVisibleTypes to -1 (was -9)
+D/InputConnectionAdaptor(26573): The input method toggled cursor monitoring on
+D/InsetsController(26573): com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity  show: ime android.view.InsetsController@bf9c56 android.view.InsetsController.applyAnimation:2234 android.view.InsetsController.applyAnimation:2205 android.view.InsetsController.onControlsChanged:1140 android.view.ViewRootImpl.onActiveControlsChanged:3349 android.view.ViewRootImpl.handleInsetsControlChanged:3303 android.view.ViewRootImpl$W.insetsControlChanged:13815 
+D/InsetsController(26573): default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@3610773
+D/ViewRootImplStubImpl(26573): requestedTypes: 8
+D/ViewRootImplStubImpl(26573): onAnimationStart
+W/InteractionJankMonitor(26573): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.example.s11_app_flutter_fventas
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.0
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.047267813
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.15922152
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.29054776
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.4184305
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.53262705
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.6296915
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.7096469
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.77412015
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.8253296
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.865555
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.8968919
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.921151
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.93983907
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.95418054
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.96515334
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.97352886
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.97990984
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9847639
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.98845214
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99125177
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99337524
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99498487
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9962044
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9971279
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99782705
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9983562
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99875665
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(26573): onAnimationEnd,canceled: false
+D/InsetsController(26573): onAnimationFinish showOnFinish: true
+D/InsetsAnimationCtrlImpl(26573): notifyFinished shown: true, currentAlpha: 1.000000, currentInsets: Insets{left=0, top=0, right=0, bottom=604}
+D/InsetsController(26573): cancelAnimation of types:8 animType:0 host:com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity invokeCallback=false
+D/InsetsController(26573): notifyFinished. shown: true runner=android.view.InsetsAnimationControlImpl@3610773
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:a7981c44: onShown
+D/InsetsAnimationCtrlImpl(26573): Animation finished abruptly.
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048667847, downTime=2048667847, phoneEventTime=21:44:12.071 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048667913, downTime=2048667847, phoneEventTime=21:44:12.137 } moveCount:0
+I/HandWritingStubImpl(26573): getCurrentKeyboardType: 1
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:5164b249: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(26573): show(ime(), fromIme=false)
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:5164b249: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor(26573): The input method toggled cursor monitoring on
+D/InputConnectionAdaptor(26573): The input method toggled cursor monitoring off
+D/InputConnectionAdaptor(26573): The input method toggled cursor monitoring on
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+I/MIUIInput(26573): [KeyEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=2048669822000000, downTime=2048669822000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=21:44:14.046
+I/MIUIInput(26573): OnBackInvokedCallback is enabled, drop Back Key Event
+I/MIUIInput(26573): back key event finish by ImeInputStage, handled: true
+I/MIUIInput(26573): [KeyEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=2048669919000000, downTime=2048669822000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=21:44:14.143
+I/MIUIInput(26573): OnBackInvokedCallback is enabled, drop Back Key Event
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:90724db2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+W/WindowOnBackDispatcher(26573): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@eaf1c4
+D/InsetsController(26573): hide(ime(), fromIme=false)
+D/InsetsController(26573): com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity hide: ime android.view.InsetsController@bf9c56 android.view.InsetsController.applyAnimation:2234 android.view.InsetsController.applyAnimation:2205 android.view.InsetsController.hide:1432 android.view.inputmethod.InputMethodManager$H.handleMessage:1495 android.os.Handler.dispatchMessage:114 android.os.Looper.loopOnce:267 
+D/InsetsController(26573): Setting requestedVisibleTypes to -9 (was -1)
+W/MIUIInput(26573): Back key is intercepted by the app
+I/MIUIInput(26573): back key event finish by ViewPostImeInputStage, handled: true
+D/InsetsController(26573): default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@8a23cd5
+D/ViewRootImplStubImpl(26573): requestedTypes: 8
+D/ViewRootImplStubImpl(26573): onAnimationStart
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.0
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+I/ImeTracker(26573): system_server:1ff2008a: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.053362485
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.17713127
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.31769007
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.4504101
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.5656217
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.6610791
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.7379182
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.79862875
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.8459889
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.8826054
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9107353
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.93224806
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9486463
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9611144
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9705772
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9777495
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.98318034
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.98728955
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9903971
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9927461
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9945213
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9958625
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9968755
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99764067
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.99821854
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 0.9986549
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/ViewRootImplStubImpl(26573): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(26573): onAnimationEnd,canceled: false
+D/InsetsController(26573): onAnimationFinish showOnFinish: false
+D/InsetsAnimationCtrlImpl(26573): notifyFinished shown: false, currentAlpha: 1.000000, currentInsets: Insets{left=0, top=0, right=0, bottom=0}
+D/InsetsController(26573): cancelAnimation of types:8 animType:1 host:com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity invokeCallback=false
+D/InsetsController(26573): notifyFinished. shown: false runner=android.view.InsetsAnimationControlImpl@8a23cd5
+D/InsetsAnimationCtrlImpl(26573): Animation finished abruptly.
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+D/FlutterJNI(26573): Sending viewport metrics to the engine.
+I/HandWritingStubImpl(26573): getCurrentKeyboardType: 1
+W/RemoteInputConnectionImpl(26573): requestCursorUpdates on inactive InputConnection
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048671008, downTime=2048671008, phoneEventTime=21:44:15.232 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048671108, downTime=2048671008, phoneEventTime=21:44:15.331 } moveCount:1
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048671707, downTime=2048671707, phoneEventTime=21:44:15.931 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048671823, downTime=2048671707, phoneEventTime=21:44:16.046 } moveCount:2
+I/HandWritingStubImpl(26573): getCurrentKeyboardType: 1
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:48f0069: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController(26573): hide(ime(), fromIme=false)
+I/ImeTracker(26573): com.example.s11_app_flutter_fventas:48f0069: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/CompatChangeReporter(26573): Compat change id reported: 395521150; UID 10484; state: ENABLED
+D/WM-SystemJobScheduler(26573): Scheduling work ID d45bebc6-4ef9-4a1f-a857-89014abc28d5Job ID 0
+D/WM-PackageManagerHelper(26573): androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+W/WindowOnBackDispatcher(26573): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@a277b94
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048676598, downTime=2048676598, phoneEventTime=21:44:20.822 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048676731, downTime=2048676598, phoneEventTime=21:44:20.955 } moveCount:3
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048678412, downTime=2048678412, phoneEventTime=21:44:22.636 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/PowerHalMgrImpl(26573): hdl:1383607, pid:26573 
+I/PowerHalMgrImpl(26573): hdl:1383608, pid:26573 
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048678511, downTime=2048678412, phoneEventTime=21:44:22.735 } moveCount:8
+I/ScrollIdentify(26573): on fling
+I/PowerHalMgrImpl(26573): hdl:1383611, pid:26573 
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048679327, downTime=2048679327, phoneEventTime=21:44:23.551 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/PowerHalMgrImpl(26573): hdl:1383616, pid:26573 
+I/PowerHalMgrImpl(26573): hdl:1383617, pid:26573 
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048679443, downTime=2048679327, phoneEventTime=21:44:23.667 } moveCount:10
+I/ScrollIdentify(26573): on fling
+I/PowerHalMgrImpl(26573): hdl:1383621, pid:26573 
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048681041, downTime=2048681041, phoneEventTime=21:44:25.264 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048681173, downTime=2048681041, phoneEventTime=21:44:25.397 } moveCount:3
+E/flutter_fventas(26573): legacy_receive_flag: 1
+D/flutter_fventas(26573): /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+W/WindowOnBackDispatcher(26573): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@a277b94
+D/WmSystemUiDebug(26573): set navigation bar color,Alpha=1.0, RGB:0,0,0 caller:io.flutter.plugin.platform.PlatformPlugin.setSystemChromeSystemUIOverlayStyle:514 io.flutter.plugin.platform.PlatformPlugin.access$700:36 io.flutter.plugin.platform.PlatformPlugin$1.setSystemUiOverlayStyle:123 io.flutter.embedding.engine.systemchannels.PlatformChannel$1.onMethodCall:130 io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage:267 io.flutter.embedding.engine.dart.DartMessenger.invokeHandler:286 io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger:313 io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run:0 android.os.Handler.handleCallback:1029 android.os.Handler.dispatchMessage:107 
+I/PowerHalMgrImpl(26573): hdl:1383624, pid:26573 
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048688361, downTime=2048688361, phoneEventTime=21:44:32.585 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048688494, downTime=2048688361, phoneEventTime=21:44:32.718 } moveCount:3
+
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building SolicitudScreen(dirty, dependencies:
+[UncontrolledProviderScope], state: _SolicitudScreenState#dc11d):
+There should be exactly one item with [DropdownButton]'s value: Comercio Pyme.
+Either zero or 2 or more [DropdownMenuItem]s were detected with the same value
+'package:flutter/src/material/dropdown.dart':
+Failed assertion: line 1830 pos 10: 'items == null ||
+             items.isEmpty ||
+             (initialValue == null && value == null) ||
+             items
+                     .where((DropdownMenuItem<T> item) => item.value == (initialValue ?? value))
+                     .length ==
+                 1'
+
+The relevant error-causing widget was:
+  SolicitudScreen
+  SolicitudScreen:file:///C:/Users/ns62/Downloads/mobile_app_fventas_andino_flutter-main/mobile_app_fventas_andino_flutter-main/lib/app/router.dart:73:13
+
+When the exception was thrown, this was the stack:
+#2      new DropdownButtonFormField (package:flutter/src/material/dropdown.dart:1830:10)
+#3      _SolicitudScreenState._contenidoPaso (package:s11_app_flutter_fventas/features/solicitud/presentation/solicitud_screen.dart:339:11)
+#4      _SolicitudScreenState.build (package:s11_app_flutter_fventas/features/solicitud/presentation/solicitud_screen.dart:253:22)
+#5      StatefulElement.build (package:flutter/src/widgets/framework.dart:5931:27)
+#6      ConsumerStatefulElement.build (package:flutter_riverpod/src/consumer.dart:539:20)
+#7      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5817:15)
+#8      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5982:11)
+#9      Element.rebuild (package:flutter/src/widgets/framework.dart:5529:7)
+#10     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2750:15)
+#11     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2807:11)
+#12     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3111:18)
+#13     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1302:21)
+#14     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#15     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#16     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#17     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#18     _invoke (dart:ui/hooks.dart:356:13)
+#19     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:444:5)
+#20     _drawFrame (dart:ui/hooks.dart:328:31)
+(elided 2 frames from class _AssertionError)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+D/libEGL  (26573): Worker thread exit 513508250624
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=2048924344, downTime=2048924344, phoneEventTime=21:48:28.568 } moveCount:0
+D/VRI[MainActivity](26573): getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+I/MIUIInput(26573): [MotionEvent] ViewRootImpl windowName 'com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=2048924426, downTime=2048924344, phoneEventTime=21:48:28.650 } moveCount:1
+I/ScrollIdentify(26573): on fling
+I/PowerHalMgrImpl(26573): hdl:1383632, pid:26573 
+I/PowerHalMgrImpl(26573): hdl:1383634, pid:26573 
+W/MessageMonitor(26573): PerfMonitor: Slow Operation: Activity com.example.s11_app_flutter_fventas/.MainActivity onPause took 241ms
+D/VRI[MainActivity](26573): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(26573): [53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]#1](f:0,a:2) destructor()
+D/BufferQueueConsumer(26573): [53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]#1(BLAST Consumer)1](id:67cd00000001,api:0,p:-1,c:26573) disconnect
+D/ViewRootImplStubImpl(26573): onSurfaceViewDetached:
+D/ViewRootImplStubImpl(26573): , vri:android.view.ViewRootImpl@47bd917, com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity
+D/ViewRootImplStubImpl(26573): , vri size:720x1640
+D/ViewRootImplStubImpl(26573): , surfaceView:io.flutter.embedding.android.FlutterSurfaceView{53b6996 V.E...... ........ 0,0-720,1640}, SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity]
+D/ViewRootImplStubImpl(26573): , surfaceView size:720x1640
+D/ViewRootImplStubImpl(26573): , surfaceControl:Surface(name=53b6996 SurfaceView[com.example.s11_app_flutter_fventas/com.example.s11_app_flutter_fventas.MainActivity](BLAST)#478407)/@0x3aaa104
+W/flutter_fventas(26573): Binder 0xb4000078d9c3f680 destroyed after setInheritRt before being parceled.
+D/BLASTBufferQueue(26573): [VRI[MainActivity]#0](f:0,a:4) destructor()
+D/BufferQueueConsumer(26573): [VRI[MainActivity]#0(BLAST Consumer)0](id:67cd00000000,api:0,p:-1,c:26573) disconnect
+Lost connection to device.

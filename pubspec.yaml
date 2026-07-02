@@ -1,0 +1,77 @@
+name: s11_app_flutter_fventas
+description: "App Gestión de Ventas Comercial — Financiera ProEmpresa. Asesores en campo."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Estado (MVVM: ViewModel = StateNotifier) ---
+  flutter_riverpod: ^2.5.1
+
+  # --- Backend remoto: API REST del backend FastAPI mobile (puerto 8003) ---
+  http: ^1.2.0
+
+  # --- Persistencia local / offline-first ---
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  flutter_secure_storage: ^9.2.2
+
+  # --- Navegacion ---
+  go_router: ^14.0.0
+
+  # --- Red y formato ---
+  connectivity_plus: ^6.0.5
+  intl: ^0.19.0
+
+  # --- Acciones del dispositivo (marcador telefonico, RF-29) ---
+  url_launcher: ^6.3.0
+
+  # --- Graficos (M11 reportes) ---
+  fl_chart: ^0.69.0
+
+  # --- Captura de fotos de documentos (M6) ---
+  image_picker: ^1.1.2
+  image: ^4.2.0  # validacion de nitidez (varianza de Laplaciano, RF-54)
+
+  # --- PDF de estado para compartir (M9 / RF-71) ---
+  pdf: ^3.11.1
+  printing: ^5.13.2
+
+  # --- GPS de gestiones (M10/RF-77) y alerta de compromiso (RF-78) ---
+  geolocator: ^12.0.0
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4  # zonedSchedule de la alerta de compromiso (RF-78)
+
+  # --- Mapa de ruta (M2 / RF-19) ---
+  google_maps_flutter: ^2.9.0
+
+  # --- Geocodificacion inversa de la ubicacion del negocio (HU-10 / RF-26) ---
+  geocoding: ^3.0.0
+
+  # --- Sincronizacion nocturna de cartera en background (HU-05 / RF-13) ---
+  workmanager: ^0.9.0+3
+  share_plus: ^12.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1 # Agregamos la dependencia para compilar los iconos
+
+# --- Configuración del Generador Automático de Iconos ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo_proempresa.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
